@@ -127,7 +127,7 @@ main
   font-size: 18px;
   line-height: 1.8;
 }
-.feature .item-text {
+.item-text {
   font-size: 14px;
   line-height: 1.8;
 }
@@ -250,4 +250,27 @@ footer
   .copyright {
     text-align: center;
   }
+}
+/* ----------------
+product.html
+----------------- */
+/* section detail ---*/
+.page-title {
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.8;
+  margin: 24px 0 16px;
+}
+.detail-text {
+  margin-bottom: 24px;
+  & p {
+    margin-bottom: 1rem;
+  }
+}
+/* section related ---*/
+.related {
+  background-color: var(--color-right-brown);
+}
+.related .section-title-en {
+  line-height: 1.6;
 }
