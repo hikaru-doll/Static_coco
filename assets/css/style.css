@@ -1,12 +1,26 @@
 @charset "utf-8";
-.wrapper {
+/* -------------
+共通スタイル
+------------- */
+.wrapper,
+.section {
   padding: 0 18px;
   max-width: 1080px;
   margin: 0 auto;
-  @media (min-width: 768px) {
+}
+.section {
+  padding: clamp(6rem, 4.569rem + 6.36vw, 10rem) 18px;
+}
+.wrapper {
+  @media (min-width: 1080px) {
     padding: 0;
   }
 }
+/* .section {
+  @media (min-width: 1080px) {
+    padding: clamp(6rem, 4.569rem + 6.36vw, 10rem) 18;
+  }
+} */
 .section-title {
   text-align: center;
 }
@@ -27,7 +41,7 @@
 }
 
 .button {
-  width: 260px;
+  width: clamp(16.25rem, 14.013rem + 9.94vw, 22.5rem);
   height: 55px;
   background-color: var(--color-brown);
   text-align: center;
@@ -42,37 +56,53 @@
     font-family: var(--font-family-en);
   }
 }
-.section {
-  padding: 96px 18px;
-}
+
 /* -----------
 header
 ------------ */
 .header {
-  padding: 20px 18px;
+  padding: clamp(1.25rem, 0.982rem + 1.19vw, 2rem)
+    clamp(1.125rem, 0.879rem + 1.09vw, 1.813rem);
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 .logo img {
-  width: 70px;
+  width: clamp(4.375rem, 4.04rem + 1.49vw, 5.313rem);
+}
+.cart-icon img {
+  width: clamp(1.5rem, 1.366rem + 0.6vw, 1.875rem);
 }
 /* ----------
 main
 ------------ */
-/* mainvisual =============== */
+/* hero =============== */
 .mainvisual img {
   margin-bottom: 24px;
 }
-.mainvisual .button {
+.hero .button {
   margin: 0;
 }
 .catchphrase {
-  font-size: 24px;
+  font-size: clamp(1.5rem, 1.142rem + 1.59vw, 2.5rem);
   line-height: 2.3;
   letter-spacing: 0.2em;
-  margin-bottom: 24px;
+  margin-bottom: clamp(1.5rem, -0.11rem + 7.16vw, 6rem);
   font-weight: 500;
+}
+@media (min-width: 768px) {
+  .mainvisual img {
+    width: 66%;
+    max-height: 689px;
+  }
+  .mainvisual {
+    text-align: right;
+  }
+  .hero-text {
+    position: absolute;
+    top: 25%;
+    left: 10%;
+  }
 }
 /* section feature ========== */
 .feature-item {
@@ -101,36 +131,79 @@ main
   font-size: 14px;
   line-height: 1.8;
 }
+@media (min-width: 768px) {
+  .feature-list > li {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 80px;
+  }
+  .feature .list-inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    margin-bottom: 160px;
+  }
+}
 /* background============== */
 .background-image {
   background-position: 50% 50%;
   background-size: cover;
   width: 100%;
-  height: 180px;
+  /* height: 180px; */
+  height: clamp(11.25rem, 0.9rem + 46vw, 40rem);
 }
 .line-top {
   background-image: url(../image/bg-lineup-sp.webp);
+  @media (min-width: 768px) {
+    background-image: url(../image/bg-lineup.webp);
+  }
 }
 .instagram-top {
   background-image: url(../image/bg-instagram-sp.webp);
+  @media (min-width: 768px) {
+    background-image: url(../image/bg-instagram.webp);
+  }
 }
 /* section line ============= */
 .line-item {
   text-align: center;
   margin-bottom: 48px;
 }
+.line-item img {
+  width: 100%;
+  aspect-ratio: 7/8;
+}
 .line-item:last-child {
   margin-bottom: 0;
 }
 .line-title {
-  font-size: 18px;
+  font-size: clamp(1.125rem, 1.08rem + 0.2vw, 1.25rem);
   line-height: 1.8;
   margin: 18px 0 8px;
 }
 .line-text {
-  font-size: 14px;
+  font-size: clamp(0.875rem, 0.83rem + 0.2vw, 1rem);
   line-height: 1.8;
   margin-bottom: 18px;
+}
+@media (min-width: 768px) {
+  .line-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 80px;
+  }
+  .line-item {
+    display: flex;
+    flex-direction: column;
+    .button {
+      margin-top: auto;
+    }
+  }
+  .line-item:last-child {
+    margin-bottom: 48px;
+  }
 }
 /* section instagram ======== */
 .instagram-list {
@@ -138,6 +211,10 @@ main
   grid-template-columns: repeat(3, 1fr);
   gap: 9px;
   margin-bottom: 48px;
+  @media (min-width: 768px) {
+    gap: 24px;
+    margin-bottom: 80px;
+  }
 }
 /* ----------
 footer
@@ -146,7 +223,7 @@ footer
   background-color: var(--color-brown);
   color: var(--color-white);
   text-align: center;
-  padding: 40px 18px 20px;
+  padding: 40px 0 20px;
   font-size: 12px;
   & a {
     color: var(--color-white);
@@ -161,4 +238,16 @@ footer
   padding: 20px 0;
   border-bottom: 1px solid var(--color-white);
   margin-bottom: 24px;
+}
+@media (min-width: 768px) {
+  .footer {
+    text-align: left;
+  }
+  .footer-menu {
+    justify-content: left;
+    gap: 24px;
+  }
+  .copyright {
+    text-align: center;
+  }
 }
