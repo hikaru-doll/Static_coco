@@ -16,6 +16,7 @@ body {
   color: var(--color-black);
   line-height: 1;
   letter-spacing: 0.08em;
+  font-size: clamp(0.875rem, 0.83rem + 0.2vw, 1rem);
 }
 img {
   max-width: 100%;
@@ -24,7 +25,6 @@ img {
 }
 a {
   text-decoration: none;
-  /* color: var(--color-text); */
 }
 ul {
   padding: 0;
