@@ -34,8 +34,6 @@
     <link rel="stylesheet" href="/assets/css/reset.css" />
     <link rel="stylesheet" href="/assets/css/variable.css" />
     <link rel="stylesheet" href="/assets/css/style.css" />
-    <link rel="stylesheet" href="/assets/css/main.css" />
-    <link rel="stylesheet" href="/assets/css/responsive.css" />
     <!-- === 構造化データ ===-->
     <!-- === GA4 ===-->
   </head>
@@ -54,7 +52,39 @@
       </div>
     </header>
     <!-- main ============================-->
-    <main class="main page-404"></main>
+    <main class="main page-404">
+      <div class="top-visual">
+        <picture>
+          <!-- mb24 -->
+          <source
+            srcset="assets/image/bg-error-kv1.webp"
+            media="(min-width: 450px)"
+          />
+          <img
+            src="assets/image/bg-error-kv-sp.webp"
+            alt="ココナッツシャンプー"
+          />
+        </picture>
+      </div>
+      <div class="wrapper">
+        <!-- <h1 class="page-title"></h1> -->
+        <h1 class="page-title">
+          <span class="page-title-en">404 ERROR</span>
+          <span class="page-title-ja"
+            >お探しのページは見つかりませんでした</span
+          >
+        </h1>
+        <p class="text">
+          申し訳ございませんが、お探しのページは見つかりませんでした。<br
+            class="pc-only"
+          />
+          ページが削除されたか、URLが変更された可能性がございます。
+        </p>
+        <div class="button">
+          <a href="index.html">TOP</a>
+        </div>
+      </div>
+    </main>
     <!-- footer =======================-->
     <footer class="footer">
       <!--padding40,18,20~ px-->
