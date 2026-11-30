@@ -56,17 +56,18 @@
     <!-- main ============================-->
     <main class="main top-page">
       <!-- hero ========-->
-      <div class="mainvisual">
-        <picture>
-          <!-- mb24 -->
-          <source
-            srcset="assets/image/bg-top-kv1.webp"
-            media="(min-width: 450px)"
-          />
-          <!--903x689 -->
-          <img src="assets/image/bg-top-kv.webp" alt="ココナッツシャンプー" />
-          <!-- 360x200 -->
-        </picture>
+      <div class="hero">
+        <div class="mainvisual">
+          <picture>
+            <!-- mb24 -->
+            <source
+              srcset="assets/image/bg-top-kv1.webp"
+              media="(min-width: 450px)"
+            />
+            <!--903x689 -->
+            <img src="assets/image/bg-top-kv.webp" alt="ココナッツシャンプー" />
+          </picture>
+        </div>
         <div class="hero-text wrapper">
           <p class="catchphrase">
             <!-- 24~40 line-height230% letter-spacing20% mb24~96-->
@@ -82,8 +83,8 @@
         </div>
       </div>
       <!-- section feature ===========-->
-      <section class="feature wrapper section">
-        <!--.section=padding96~ px-->
+      <section class="feature section">
+        <!--.section=padding96~160 px-->
         <h2 class="section-title">
           <span class="section-title-en">FEATURE</span>
           <!-- Lato bold 20~32 lh100% ls40% mb16~20-->
@@ -91,75 +92,83 @@
           <!-- Noto 14~18 lh100% ls8% mb48~80-->
         </h2>
         <ul class="feature-list">
-          <!-- grid -->
-          <li class="feature-item flex">
-            <div class="item-image">
-              <!--margin-bottom 48~ px -->
-              <img
-                src="assets/image/pic-top-feature-coconut.webp"
-                alt="ココナッツ"
-              />
-            </div>
-            <h3 class="item-title">
-              <!--margin20,0,6 ~ px -->
-              <span class="item-title-en">Coconut oil</span>
-              <!--Lato font-size14 ~ px line-height 180% letter-spacing12% margin-bottom ~ px padding ~ px-->
-              <span class="item-title-ja">ココナッツオイル</span>
-              <!-- font-size 18~ px line-height 180% letter-spacing 8% -->
-            </h3>
-            <p class="item-text">
-              <!-- font-size 14~ px line-height 180% letter-spacing 8% margin-bottom ~ px padding ~ px-->
-              親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。なぜそんな無闇をしたと聞く人があるかも知れぬ。別段深い理由でもない。
-            </p>
-          </li>
           <li class="feature-item">
             <div class="item-image">
-              <img
-                src="assets/image/pic-top-feature-argan.webp"
-                alt="アルガンの木"
-                loading="lazy"
-              />
+              <picture>
+                <source
+                  srcset="assets/image/pic-top-feature-coconut2.webp"
+                  media="(min-width: 768px)"
+                />
+                <img
+                  src="assets/image/pic-top-feature-coconut.webp"
+                  alt="ココナッツ"
+                />
+              </picture>
             </div>
-            <h3 class="item-title">
-              <span class="item-title-en">Argan oil</span>
-              <span class="item-title-ja">アルガンオイル</span>
-            </h3>
-            <p class="item-text">
-              親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
-            </p>
-          </li>
-          <li class="feature-item">
-            <div class="item-image">
-              <img
-                src="assets/image/pic-top-feature-sunflower.webp"
-                alt="ヒマワリの花"
-                loading="lazy"
-              />
+            <div class="item-inner">
+              <h3 class="item-title">
+                <!--margin20,0,6 ~ px -->
+                <span class="item-title-en">Coconut oil</span>
+                <!--Lato font-size14 ~ px line-height 180% letter-spacing12% margin-bottom ~ px padding ~ px-->
+                <span class="item-title-ja">ココナッツオイル</span>
+                <!-- font-size 18~ px line-height 180% letter-spacing 8% -->
+              </h3>
+              <p class="item-text">
+                <!-- font-size 14~ px line-height 180% letter-spacing 8% margin-bottom ~ px padding ~ px-->
+                親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。なぜそんな無闇をしたと聞く人があるかも知れぬ。別段深い理由でもない。
+              </p>
             </div>
-            <h3 class="item-title">
-              <span class="item-title-en">Sunflower oil</span>
-              <span class="item-title-ja">サンフラワーオイル</span>
-            </h3>
-            <p class="item-text">
-              親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
-            </p>
           </li>
-          <li class="feature-item">
-            <div class="item-image">
-              <img
-                src="assets/image/pic-top-feature-camellia.webp"
-                alt="椿の花"
-                loading="lazy"
-              />
-            </div>
-            <h3 class="item-title">
-              <span class="item-title-en">Camellia oil</span>
-              <span class="item-title-ja">カメリアオイル</span>
-            </h3>
-            <p class="item-text">
-              親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
-            </p>
-          </li>
+          <div class="list-inner">
+            <li class="feature-item">
+              <div class="item-image">
+                <img
+                  src="assets/image/pic-top-feature-argan.webp"
+                  alt="アルガンの木"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="item-title">
+                <span class="item-title-en">Argan oil</span>
+                <span class="item-title-ja">アルガンオイル</span>
+              </h3>
+              <p class="item-text">
+                親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+              </p>
+            </li>
+            <li class="feature-item">
+              <div class="item-image">
+                <img
+                  src="assets/image/pic-top-feature-sunflower.webp"
+                  alt="ヒマワリの花"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="item-title">
+                <span class="item-title-en">Sunflower oil</span>
+                <span class="item-title-ja">サンフラワーオイル</span>
+              </h3>
+              <p class="item-text">
+                親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+              </p>
+            </li>
+            <li class="feature-item">
+              <div class="item-image">
+                <img
+                  src="assets/image/pic-top-feature-camellia.webp"
+                  alt="椿の花"
+                  loading="lazy"
+                />
+              </div>
+              <h3 class="item-title">
+                <span class="item-title-en">Camellia oil</span>
+                <span class="item-title-ja">カメリアオイル</span>
+              </h3>
+              <p class="item-text">
+                親譲りの無鉄砲で小供の時から損ばかりしている。小学校に居る時分学校の二階から飛び降りて一週間ほど腰を抜かした事がある。
+              </p>
+            </li>
+          </div>
         </ul>
       </section>
       <!-- section line ============-->
@@ -167,7 +176,7 @@
         <!-- background-imageで -->
         <!--360x180 ~  -->
       </div>
-      <section class="line wrapper section">
+      <section class="line section">
         <h2 class="section-title">
           <span class="section-title-en">LINE UP</span>
           <span class="section-title-ja"
@@ -183,9 +192,9 @@
               loading="lazy"
             /><!--323x370px-->
             <h3 class="line-title">coco シャンプー01</h3>
-            <!-- font-size18~ px line-height 180% letter-spacing 8% margin-bottom18,8~ -->
+            <!-- font-size18~20px line-height 180% letter-spacing 8% margin-bottom18,8~ -->
             <p class="line-text">
-              <!-- font-size 14~ px line-height180% letter-spacing8% margin-bottom ~ px padding ~ px-->
+              <!-- font-size 14~16px line-height180% letter-spacing8% margin-bottom ~ px padding ~ px-->
               パーマやカラーで<br />
               傷んだ髪におすすめ
             </p>
@@ -242,7 +251,7 @@
         <!--360x180 ~  -->
       </div>
       <!-- section instagram ============-->
-      <section class="instagram wrapper section">
+      <section class="instagram section">
         <h2 class="section-title">
           <span class="section-title-en">INSTAGRAM</span>
           <span class="section-title-ja">インスタグラムで情報発信中</span>
@@ -279,18 +288,20 @@
     <!-- footer =======================-->
     <footer class="footer">
       <!--padding40,18,20~ px-->
-      <img src="assets/image/logo-white.png" alt="coco" />
-      <nav class="footer-navigation">
-        <ul class="footer-menu">
-          <!--margin-bottom20~  padding24,0~ px-->
-          <li><a href="#">運営会社</a></li>
-          <li><a href="#">利用規約</a></li>
-          <li><a href="#">プライバシーポリシー</a></li>
-          <li><a href="#">特定表記法</a></li>
-          <li><a href="#">お問い合わせ</a></li>
-        </ul>
-      </nav>
-      <p class="copyright">&copy;<span id="year"></span>coco,inc.</p>
+      <div class="footer-inner wrapper">
+        <img src="assets/image/logo-white.png" alt="coco" />
+        <nav class="footer-navigation">
+          <ul class="footer-menu">
+            <!--margin-bottom20~  padding24,0~ px-->
+            <li><a href="#">運営会社</a></li>
+            <li><a href="#">利用規約</a></li>
+            <li><a href="#">プライバシーポリシー</a></li>
+            <li><a href="#">特定表記法</a></li>
+            <li><a href="#">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <p class="copyright">&copy;<span id="year"></span>coco,inc.</p>
+      </div>
     </footer>
     <script src="main.js"></script>
   </body>
