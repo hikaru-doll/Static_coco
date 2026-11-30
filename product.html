@@ -8,19 +8,22 @@
       name="description"
       content="天然素材を使用した髪や頭皮に優しいシャンプーのラインナップです"
     />
-    <!-- アニメーション有効の目印 -->
-    <script>
-      document.documentElement.classList.add("js");
-    </script>
-    <!-- <link rel="canonical" href=""> -->
+
+    <link rel="canonical" href="https://hikarudoll.xsrv.jp/coco" />
     <!--=== ogp ===-->
-    <!-- <meta property="og:title" content="ページタイトル" />
-  　<meta property="og:site_name" content="サイトタイトル">
-    <meta property="og:description" content="説明文" />
+    <meta property="og:title" content="商品詳細|coco" />
+    <meta property="og:site_name" content="coco" />
+    <meta
+      property="og:description"
+      content="天然素材を使用した髪や頭皮に優しいシャンプーの詳細です"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://example.com/page/" />
-    <meta property="og:image" content="https://example.com/ogp.png" />
-    <meta name="twitter:card" content="summary_large_image" /> -->
+    <meta property="og:url" content="https://hikarudoll.xsrv.jp/coco" />
+    <meta
+      property="og:image"
+      content="https://hikarudoll.xsrv.jp/coco/assets/image/ogp1.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <!--=== google fonts ===-->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,9 +34,9 @@
     <!--=== favicon ===-->
     <link rel="icon" href="assets/image/favicon.png" />
     <!--=== css ===-->
-    <link rel="stylesheet" href="/assets/css/reset.css" />
-    <link rel="stylesheet" href="/assets/css/variable.css" />
-    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/reset.css" />
+    <link rel="stylesheet" href="assets/css/variable.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
     <!-- === 構造化データ ===-->
     <!-- === GA4 ===-->
   </head>
@@ -55,7 +58,6 @@
     <main class="main page-product">
       <div class="top-visual">
         <picture>
-          <!-- mb24 -->
           <source
             srcset="assets/image/bg-instagram.webp"
             media="(min-width: 450px)"
@@ -67,30 +69,30 @@
         </picture>
       </div>
       <!-- section detail ===========-->
-      <section class="detail section wrapper">
-        <div class="detail-image">
-          <img src="assets/image/pic-product.webp" alt="cocoシャンプー01" />
-        </div>
-        <div class="detail-inner">
-          <h1 class="page-title">coco シャンプー01</h1>
-          <!--medium font-size22~ px line-height180% letter-spacing8% margin24,0,16~ px padding~ px-->
-          <div class="detail-text item-text">
-            <!--margin-bottom24~ px padding-bottom~ px-->
-            <p>
-              親譲りの無鉄砲で小供の時から損ばかりしてい
-              る。小学校に居る時分学校の二階から飛び降り
-              て一週間ほど腰を抜かした事がある。なぜそん
-              な無闇をしたと聞く人があるかも知れぬ。別段 深い理由でもない。
-            </p>
-            <p>
-              親譲りの無鉄砲で小供の時から損ばかりしてい
-              る。小学校に居る時分学校の二階から飛び降り
-              て一週間ほど腰を抜かした事がある。なぜそん
-              な無闇をしたと聞く人があるかも知れぬ。別段 深い理由でもない。
-            </p>
+      <section class="detail section">
+        <div class="wrapper">
+          <div class="detail-image">
+            <img src="assets/image/pic-product.webp" alt="cocoシャンプー01" />
           </div>
-          <div class="button">
-            <a href="#">購入する</a>
+          <div class="detail-inner">
+            <h1 class="page-title">coco シャンプー01</h1>
+            <div class="detail-text item-text">
+              <p>
+                親譲りの無鉄砲で小供の時から損ばかりしてい
+                る。小学校に居る時分学校の二階から飛び降り
+                て一週間ほど腰を抜かした事がある。なぜそん
+                な無闇をしたと聞く人があるかも知れぬ。別段 深い理由でもない。
+              </p>
+              <p>
+                親譲りの無鉄砲で小供の時から損ばかりしてい
+                る。小学校に居る時分学校の二階から飛び降り
+                て一週間ほど腰を抜かした事がある。なぜそん
+                な無闇をしたと聞く人があるかも知れぬ。別段 深い理由でもない。
+              </p>
+              <div class="button">
+                <a href="#">購入する</a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -102,7 +104,6 @@
               >RELATED<br class="sp-only" />
               PRODUCTS</span
             >
-            <!--lh160% -->
             <span class="section-title-ja">関連商品</span>
           </h2>
           <ul class="line-list">
@@ -154,12 +155,13 @@
     </main>
     <!-- footer =======================-->
     <footer class="footer">
-      <!--padding40,18,20~ px-->
-      <div class="footer-inner">
-        <img src="assets/image/logo-white.png" alt="coco" />
+      <div class="footer-inner wrapper">
+        <a href="index.html"
+          ><img src="assets/image/logo-white.png" alt="coco"
+        /></a>
+
         <nav class="footer-navigation">
           <ul class="footer-menu">
-            <!--margin-bottom20~  padding24,0~ px-->
             <li><a href="#">運営会社</a></li>
             <li><a href="#">利用規約</a></li>
             <li><a href="#">プライバシーポリシー</a></li>
