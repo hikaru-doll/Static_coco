@@ -147,17 +147,21 @@ main
   line-height: 1.8;
 }
 @media (min-width: 768px) {
-  .feature-list > li {
+  .full-width article {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 80px;
     align-items: center;
-    margin-bottom: 80px;
   }
-  .feature .list-inner {
+  .feature-list {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 60px;
+  }
+  .full-width {
+    margin-bottom: 80px;
+    grid-column: 1/-1;
+    margin-bottom: 0;
   }
 }
 /* background============== */
