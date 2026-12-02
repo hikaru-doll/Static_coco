@@ -94,6 +94,7 @@ main
 /* hero =============== */
 .mainvisual img {
   margin-bottom: 24px;
+  width: 100%;
 }
 .hero .button {
   margin: 0;
